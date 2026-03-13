@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>MARCAS</title>
+</head>
+
+<body>
+    <h1>Eliminar Marca</h1>
+    <form>
+        <input type="text" id="idEliminar" name="id" value="id" />&nbsp;
+        <input type="button" id="btn-eliminar" name="btn-eliminar" value="eliminar"
+            onclick="eliminar(document.getElementById('idEliminar').value)" /></br>
+        <input type="button" id="inicio" name="inicio" value="inicio"
+            onclick="window.location.href='index.html'" />&nbsp;
+        <input type="button" id="crear" name="btn-navegar-crear" value="crear" onclick="window.location.href='crear.html'" />&nbsp;
+        <input type="button" id="editar" name="btn-navegar-editar" value="editar"
+            onclick="window.location.href='editar.html'" />&nbsp;
+
+    </form>
+</body>
+<script src="js/apiFetch.js"></script>
+
+</html>

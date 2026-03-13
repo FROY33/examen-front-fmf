@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>MARCAS</title>
+</head>
+
+<body>
+    <h1>Crear Marca</h1>
+    <form>
+        <input type="text" id="nombreCrear" name="nombre" value="nombre" />&nbsp;
+        <input type="text" id="pais_origenCrear" name="pais_origen" value="pais_origen" />&nbsp;
+        <input type="text" id="fundacionCrear" name="fundacion" value="fundacion" />&nbsp;
+        <input type="button" id="btn-crear" name="btn-crear" value="crear"
+            onclick="crear(document.getElementById('nombreCrear').value, document.getElementById('pais_origenCrear').value, document.getElementById('fundacionCrear').value)" /></br>
+        <input type="button" id="inicio" name="inicio" value="inicio"
+            onclick="window.location.href='index.html'" />&nbsp;
+        <input type="button" id="editar" name="btn-navegar-editar" value="editar"
+            onclick="window.location.href='editar.html'" />&nbsp;
+        <input type="button" id="eliminar" name="btn-navegar-eliminar" value="eliminar"
+            onclick="window.location.href='eliminar.html'" />&nbsp;
+
+    </form>
+</body>
+<script src="js/apiFetch.js"></script>
+
+</html>

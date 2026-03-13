@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>MARCAS</title>
+</head>
+
+<body>
+    <h1>MARCAS</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>País de Origen</th>
+                <th>Fundación</th>
+            </tr>
+        </thead>
+        <tbody id="lista-marcas">
+
+        </tbody>
+    </table>
+
+    <form>
+        <input type="button" id="crear" name="crear" value="crear" onclick="window.location.href='crear.html'" />&nbsp;
+        <input type="button" id="editar" name="editar" value="editar"
+            onclick="window.location.href='editar.html'" />&nbsp;
+        <input type="button" id="eliminar" name="eliminar" value="eliminar"
+            onclick="window.location.href='eliminar.html'" />&nbsp;
+
+    </form>
+</body>
+<script src="js/apiFetch.js"></script>
+
+</html>
